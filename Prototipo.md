@@ -35,6 +35,11 @@ Tela onde o usuário poderá entrar em contato com nossa empresa para informar a
 <img width="190" height="569" alt="image" src="https://github.com/user-attachments/assets/b09125b1-2710-4587-b8a3-1491c0ba1961" />
 
 
+## Navegação
+
+A tela de carregamento será a primeira a aparecer, depois de um tempo de carregamento vai para a página inicial, a partir desta o usuário pode ir para qualquer outra usando a barra de navegação que aparece na parte inferior das telas
+
+
 
 
 
